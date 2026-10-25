@@ -1,5 +1,5 @@
 - project: "libyang"
-  description: "Discovered two published vulnerabilities"
+  description: "Two published vulnerabilities"
   links:
     - label: "GHSA-jq97-j23h-2vqw"
       url: "https://github.com/CESNET/libyang/security/advisories/GHSA-jq97-j23h-2vqw"
@@ -7,13 +7,19 @@
       url: "https://github.com/CESNET/libyang/security/advisories/GHSA-g4fc-jhgv-f3pc"
 
 - project: "libarchive"
-  description: "Discovered a confirmed vulnerability"
+  description: "Confirmed and fixed vulnerability"
   links:
     - label: "Issue #3417"
       url: "https://github.com/libarchive/libarchive/issues/3417"
 
+- project: "zip-rs/zip2"
+  description: "Published vulnerability"
+  links:
+    - label: "GHSA-9hj8-73fh-9963"
+      url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-9hj8-73fh-9963"
+
 - project: "Mobile banking app"
-  description: "Discovered a critical hard-coded key-exposure vulnerability"
+  description: "Confirmed critical hard-coded key exposure; exposed key removed"
   links:
     - label: "Details"
       url: "https://github.com/Yeaseen/vuln_discovery_0"

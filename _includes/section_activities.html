@@ -53,8 +53,8 @@
               </li>
 
               <li>
-                <span style="color: red; font-weight: bold"><b>100</b></span> bugs (new and developer-confirmed):
-                Details in
+                <span style="color: red; font-weight: bold"><b>104</b></span> bug discoveries:
+                Selected detailed reports in
                 <a href="https://futures.cs.utah.edu/bugs/?search=Yeaseen" target="_blank" rel="noopener">
                   FuTURES<sup>3</sup> Lab's Bug Tracker
                 </a>
@@ -80,7 +80,15 @@
             <ul class="bug-grid">
               {% for bug_discovery in site.data.bug_discoveries %}
                 <li>
-                  <a href="{{ bug_discovery.url }}" target="_blank" rel="noopener">{{ bug_discovery.project }}</a>
+                  {% if bug_discovery.links %}
+                    <span>{{ bug_discovery.project }}:
+                      {% for link in bug_discovery.links %}
+                        <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>{% unless forloop.last %},{% endunless %}
+                      {% endfor %}
+                    </span>
+                  {% else %}
+                    <a href="{{ bug_discovery.url }}" target="_blank" rel="noopener">{{ bug_discovery.project }}</a>
+                  {% endif %}
                   <span class="pill">{{ bug_discovery.count }}</span>
                 </li>
               {% endfor %}

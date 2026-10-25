@@ -10,6 +10,22 @@
   count: 1
   url: "https://github.com/nodejs/node/pull/61233"
 
+- project: "qs"
+  count: 2
+  links:
+    - label: "#619"
+      url: "https://github.com/ljharb/qs/issues/619"
+    - label: "changelog"
+      url: "https://github.com/ljharb/qs/blob/main/CHANGELOG.md#L14"
+
+- project: "Git LFS"
+  count: 1
+  url: "https://github.com/git-lfs/git-lfs/issues/6346"
+
+- project: "python-multipart"
+  count: 1
+  url: "https://github.com/Kludex/python-multipart/pull/325"
+
 - project: "CxGo"
   count: 18
   url: "https://github.com/gotranspile/cxgo/issues?q=is%3Aissue+author%3AYeaseen"
