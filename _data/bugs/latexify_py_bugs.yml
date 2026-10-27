@@ -1,0 +1,7 @@
+- date: "2023-12-06"
+  project: "Latexify_py"
+  title: "math.pow not working properly on google colab"
+  status: "confirmed"
+  url: "https://github.com/google/latexify_py/issues/200"
+  reference: "Issue #200"
+  highlight: "math.pow"

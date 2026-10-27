@@ -1,0 +1,84 @@
+---
+layout: page_layout
+title: Bug Reports
+section: bugs
+permalink: /bugs/
+---
+
+<section class="site-section bg-light" id="section-bugs">
+  <div class="container">
+    <div class="section-heading text-center">
+      <h2>Bug <strong>Reports</strong></h2>
+    </div>
+
+    <div class="bugs-content">
+      <p class="bugs-intro">My reported Bugs and security vulnerabilities. The <a href="{{ '/activities' | relative_url }}">Activities</a> page has the project-level summary.</p>
+
+      <div class="bugs-toolbar">
+        <div class="bugs-search">
+          <label for="bug-search">Search reports</label>
+          <input id="bug-search" type="search" placeholder="Search project or bug" autocomplete="off" />
+        </div>
+        <div class="bugs-filter">
+          <label for="bug-status">Status</label>
+          <select id="bug-status">
+            <option value="all">All statuses</option>
+            <option value="fixed">Fixed</option>
+            <option value="confirmed">Confirmed</option>
+            <option value="reported">Reported</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="bugs-table-wrap">
+        <table class="bugs-table">
+          <caption class="sr-only">Selected bug discoveries, newest first</caption>
+          <thead>
+            <tr>
+              <th scope="col">Project</th>
+              <th scope="col">Finding</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody id="bug-rows">
+            {% assign bugs = "" | split: "," %}
+            {% for project_file in site.data.bugs %}
+              {% assign bugs = bugs | concat: project_file[1] %}
+            {% endfor %}
+            {% assign bugs = bugs | sort: "date" | reverse %}
+            {% for bug in bugs %}
+              <tr data-status="{{ bug.status | escape }}">
+                <td class="bugs-project">
+                  <span>{{ bug.project | escape }}</span><sup class="bugs-project-ref"><a href="{{ bug.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ bug.project | escape }} {{ bug.reference | escape }}" title="{{ bug.reference | escape }}">{{ bug.reference | remove: "Issue " | escape }}</a></sup>
+                  <time datetime="{{ bug.date }}">{{ bug.date | date: "%b %-d, %Y" }}</time>
+                </td>
+                <td class="bugs-finding">
+                  {% if bug.highlight != blank %}
+                    {% assign escaped_title = bug.title | escape %}
+                    {% assign escaped_highlight = bug.highlight | escape %}
+                    {% capture marked_highlight %}<code class="bugs-highlight">{{ escaped_highlight }}</code>{% endcapture %}
+                    {{ escaped_title | replace: escaped_highlight, marked_highlight }}
+                  {% else %}
+                    {{ bug.title | escape }}
+                  {% endif %}
+                </td>
+                <td><span class="bugs-status bugs-status--{{ bug.status | escape }}">{{ bug.status | capitalize }}</span></td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      <p id="bugs-empty" class="bugs-empty" hidden>No reports match your search.</p>
+      <div id="bugs-pagination" class="bugs-pagination" hidden>
+        <p id="bugs-count" aria-live="polite"></p>
+        <div class="bugs-page-buttons">
+          <button id="bugs-prev" type="button">Previous</button>
+          <span id="bugs-page" aria-live="polite"></span>
+          <button id="bugs-next" type="button">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="{{ '/js/bugs.js' | relative_url }}" defer></script>

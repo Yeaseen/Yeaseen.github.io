@@ -1,0 +1,7 @@
+- date: "2023-09-03"
+  project: "Polyglot"
+  title: "Parser failed to parse 'BuiltinObjFile' directory files"
+  status: "fixed"
+  url: "https://github.com/s3team/Polyglot/issues/9"
+  reference: "Issue #9"
+  highlight: "BuiltinObjFile"

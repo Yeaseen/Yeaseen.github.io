@@ -16,7 +16,7 @@
     - label: "#619"
       url: "https://github.com/ljharb/qs/issues/619"
     - label: "changelog"
-      url: "https://github.com/ljharb/qs/blob/main/CHANGELOG.md#L14"
+      url: "https://github.com/ljharb/qs/blob/bb03bce2236660c910a494ddc270937bad65f123/CHANGELOG.md#L14"
 
 - project: "Git LFS"
   count: 1

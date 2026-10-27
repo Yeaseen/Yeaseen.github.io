@@ -1,3 +1,9 @@
+- project: "zip-rs/zip2"
+  description: "Published and fixed vulnerability"
+  links:
+    - label: "CVE-2026-115907"
+      url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-9hj8-73fh-9963"
+
 - project: "libyang"
   description: "Two published vulnerabilities"
   links:
@@ -11,12 +17,6 @@
   links:
     - label: "Issue #3417"
       url: "https://github.com/libarchive/libarchive/issues/3417"
-
-- project: "zip-rs/zip2"
-  description: "Published vulnerability"
-  links:
-    - label: "GHSA-9hj8-73fh-9963"
-      url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-9hj8-73fh-9963"
 
 - project: "Mobile banking app"
   description: "Confirmed critical hard-coded key exposure; exposed key removed"

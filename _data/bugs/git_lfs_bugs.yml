@@ -1,0 +1,7 @@
+- date: "2026-09-15"
+  project: "Git LFS"
+  title: "Duplicate Batch API objects cause Git LFS to crash"
+  status: "confirmed"
+  url: "https://github.com/git-lfs/git-lfs/issues/6346"
+  reference: "Issue #6346"
+  highlight: "Duplicate Batch API objects"

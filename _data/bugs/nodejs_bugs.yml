@@ -1,0 +1,7 @@
+- date: "2026-01-01"
+  project: "Node.js"
+  title: "Incorrect rmSync error messages for non-ASCII paths"
+  status: "fixed"
+  url: "https://github.com/nodejs/node/pull/61233"
+  reference: "PR #61233"
+  highlight: "rmSync"

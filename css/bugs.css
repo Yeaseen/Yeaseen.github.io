@@ -1,0 +1,231 @@
+#section-bugs {
+  color: #263747;
+}
+
+#section-bugs [hidden] {
+  display: none !important;
+}
+
+#section-bugs .bugs-content {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#section-bugs .bugs-intro {
+  margin: 6px 0 24px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+#section-bugs a {
+  color: #0b63ce;
+}
+
+#section-bugs .bugs-toolbar {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+#section-bugs .bugs-search {
+  flex: 1 1 380px;
+}
+
+#section-bugs .bugs-filter {
+  flex: 0 1 190px;
+}
+
+#section-bugs .bugs-toolbar label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#section-bugs .bugs-toolbar input,
+#section-bugs .bugs-toolbar select {
+  width: 100%;
+  height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #acb9c5;
+  border-radius: 4px;
+  background: #fff;
+  color: #263747;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+#section-bugs .bugs-toolbar input:focus,
+#section-bugs .bugs-toolbar select:focus,
+#section-bugs .bugs-page-buttons button:focus-visible {
+  outline: 2px solid #0b63ce;
+  outline-offset: 2px;
+}
+
+#section-bugs .bugs-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #d7dfe6;
+  border-radius: 5px;
+  background: #fff;
+}
+
+#section-bugs .bugs-table {
+  width: 100%;
+  min-width: 720px;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+#section-bugs .bugs-table thead {
+  background: #f0f4f7;
+  color: #263747;
+  border-bottom: 2px solid #ff9f55;
+}
+
+#section-bugs .bugs-table th {
+  padding: 12px 16px;
+  font-weight: 700;
+  text-align: left;
+}
+
+#section-bugs .bugs-table td {
+  padding: 12px 16px;
+  border-top: 1px solid #e5e9ee;
+  vertical-align: middle;
+}
+
+#section-bugs .bugs-table tbody tr:nth-child(even) {
+  background: #f8fafb;
+}
+
+#section-bugs .bugs-table tbody tr:hover {
+  background: #eef5fa;
+}
+
+#section-bugs .bugs-project {
+  width: 220px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#section-bugs .bugs-project-ref {
+  margin-left: 4px;
+  font-size: 0.75em;
+  font-weight: 600;
+}
+
+#section-bugs .bugs-project time {
+  display: block;
+  margin-top: 2px;
+  color: #647586;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+#section-bugs .bugs-finding {
+  color: #263747;
+}
+
+#section-bugs .bugs-highlight {
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: #fff0f2;
+  color: #a3293c;
+  font-size: 0.91em;
+  font-weight: 600;
+  white-space: normal;
+}
+
+#section-bugs .bugs-table td:nth-child(3) {
+  width: 120px;
+}
+
+#section-bugs .bugs-status {
+  display: inline-block;
+  min-width: 80px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#section-bugs .bugs-status--fixed {
+  background: #e6f0fb;
+  color: #145394;
+}
+
+#section-bugs .bugs-status--confirmed {
+  background: #e1f3e8;
+  color: #17613a;
+}
+
+#section-bugs .bugs-status--reported {
+  background: #fff0d4;
+  color: #805000;
+}
+
+#section-bugs .bugs-empty {
+  margin: 24px 0;
+  font-weight: 400;
+}
+
+#section-bugs .bugs-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+#section-bugs .bugs-pagination p {
+  margin: 0;
+}
+
+#section-bugs .bugs-page-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#section-bugs .bugs-page-buttons button {
+  padding: 6px 10px;
+  border: 1px solid #aab8c5;
+  border-radius: 4px;
+  background: #fff;
+  color: #263747;
+  cursor: pointer;
+}
+
+#section-bugs .bugs-page-buttons button:hover:not(:disabled) {
+  background: #e8f0f7;
+}
+
+#section-bugs .bugs-page-buttons button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+@media (max-width: 600px) {
+  #section-bugs .bugs-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #section-bugs .bugs-search,
+  #section-bugs .bugs-filter {
+    flex: auto;
+    width: 100%;
+  }
+
+  #section-bugs .bugs-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

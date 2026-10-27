@@ -1,0 +1,7 @@
+- date: "2026-08-22"
+  project: "libarchive"
+  title: "ISO9660 cleanup can dereference a NULL path table after allocation failure"
+  status: "fixed"
+  url: "https://github.com/libarchive/libarchive/issues/3417"
+  reference: "Issue #3417"
+  highlight: "NULL path table"

@@ -1,0 +1,7 @@
+- date: "2026-10-22"
+  project: "zip-rs/zip2"
+  title: "Attacker-controlled ZIP64 size causes denial of service in legacy ZIP extraction"
+  status: "fixed"
+  url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-9hj8-73fh-9963"
+  reference: "CVE-2026-115907"
+  highlight: "denial of service"

@@ -1,0 +1,7 @@
+- date: "2025-03-13"
+  project: "Go Compiler"
+  title: "len(*f()) fails to panic when f() returns a nil array pointer"
+  status: "fixed"
+  url: "https://github.com/golang/go/issues/72844"
+  reference: "Issue #72844"
+  highlight: "len(*f())"

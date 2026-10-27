@@ -1,0 +1,7 @@
+- date: "2026-06-16"
+  project: "Port-Libjson"
+  title: "Rust port misses upper-bound length check in json_object_set_string_len function"
+  status: "reported"
+  url: "https://github.com/safelibs/port-libjson/issues/5"
+  reference: "Issue #5"
+  highlight: "json_object_set_string_len"
