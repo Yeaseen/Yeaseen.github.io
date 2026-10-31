@@ -2,7 +2,7 @@
   description: "Published and fixed vulnerability"
   links:
     - label: "CVE-2026-115907"
-      url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-9hj8-73fh-9963"
+      url: "https://github.com/advisories/GHSA-9hj8-73fh-9963"
 
 - project: "libyang"
   description: "Two published vulnerabilities"

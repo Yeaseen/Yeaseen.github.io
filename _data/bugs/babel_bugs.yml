@@ -9,7 +9,7 @@
 - date: "2025-03-19"
   project: "Babel"
   title: "Babel incorrectly transpiles BigInt exponentiation (**) into Math.pow(), causing a TypeError"
-  status: "reported"
+  status: "confirmed"
   url: "https://github.com/babel/babel/issues/17190"
   reference: "Issue #17190"
   highlight: "Math.pow()"

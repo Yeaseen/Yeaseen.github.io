@@ -9,7 +9,7 @@
 - date: "2026-09-10"
   project: "qs"
   title: "Bracket-tail text is silently discarded when parsing query keys"
-  status: "reported"
+  status: "confirmed"
   url: "https://github.com/ljharb/qs/issues/619"
   reference: "Issue #619"
   highlight: "Bracket-tail text"
