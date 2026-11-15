@@ -1,7 +1,7 @@
 - date: "2026-06-18"
   project: "Port-Libyaml"
   title: "Rust port checks max file size before libyaml EOF early return in yaml_parser_update_buffer"
-  status: "reported"
+  status: "pending"
   url: "https://github.com/safelibs/port-libyaml/issues/5"
   reference: "Issue #5"
   highlight: "yaml_parser_update_buffer"

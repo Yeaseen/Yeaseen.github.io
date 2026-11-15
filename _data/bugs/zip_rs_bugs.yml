@@ -5,3 +5,11 @@
   url: "https://github.com/advisories/GHSA-9hj8-73fh-9963"
   reference: "CVE-2026-115907"
   highlight: "denial of service"
+
+- date: "2026-11-14"
+  project: "zip-rs/zip2"
+  title: "Concatenated archives bypass ZipStreamReader header checks and enable archive cloaking"
+  status: "fixed"
+  url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-mpc8-q7jp-wjrf"
+  reference: "GHSA-mpc8-q7jp-wjrf"
+  highlight: "archive cloaking"

@@ -52,13 +52,13 @@
                 </ul>
               </li>
 
-              <li>
+              <!-- <li>
                 <span style="color: red; font-weight: bold"><b>104</b></span> bug discoveries:
                 <a href="{{ '/bugs/' | relative_url }}">Browse detailed bug reports</a>
-                <!-- or see <a href="https://futures.cs.utah.edu/bugs/?search=Yeaseen" target="_blank" rel="noopener">
+                or see <a href="https://futures.cs.utah.edu/bugs/?search=Yeaseen" target="_blank" rel="noopener">
                   FuTURES<sup>3</sup> Lab's Bug Tracker
-                </a> -->
-              </li>
+                </a>
+              </li> -->
 
             </ul>
 
@@ -66,17 +66,18 @@
             <ul class="list compact">
               {% for disclosure in site.data.security_disclosures %}
                 <li>
-                  <span class="os-repo">{{ disclosure.project }}</span> — {{ disclosure.description }}:
+                  <span class="os-repo">{{ disclosure.project }}</span> — {% if disclosure.description %}{{ disclosure.description }} ({% endif %}
                   {% for link in disclosure.links %}
                     <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>{% unless forloop.last %},{% endunless %}
                   {% endfor %}
+                  {% if disclosure.description %}){% endif %}
                 </li>
               {% endfor %}
             </ul>
           
 
             <!-- Bug discoveries (VISIBLE) -->
-            <h3 class="subheading">Bug Discoveries<span class="badge"><i class="fas fa-bug"></i></span></h3>
+            <h3 class="subheading"> <span style="color: red; font-weight: bold"><b>104</b></span> Bug<span class="badge"><i class="fas fa-bug"></i></span>Discoveries : <a href="{{ '/bugs/' | relative_url }}">Browse detailed bug reports</a></h3>
             <ul class="bug-grid">
               {% for bug_discovery in site.data.bug_discoveries %}
                 <li>

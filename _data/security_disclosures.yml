@@ -1,11 +1,18 @@
 - project: "zip-rs/zip2"
-  description: "Published and fixed vulnerability"
   links:
     - label: "CVE-2026-115907"
       url: "https://github.com/advisories/GHSA-9hj8-73fh-9963"
+    - label: "GHSA-mpc8-q7jp-wjrf"
+      url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-mpc8-q7jp-wjrf"
+
+- project: "russh"
+  links:
+    - label: "CVE-2026-128087"
+      url: "https://github.com/advisories/GHSA-9264-jvgf-6w2f"
+    - label: "CVE-2026-128088"
+      url: "https://github.com/advisories/GHSA-736f-c93q-9fwx"
 
 - project: "libyang"
-  description: "Two published vulnerabilities"
   links:
     - label: "GHSA-jq97-j23h-2vqw"
       url: "https://github.com/CESNET/libyang/security/advisories/GHSA-jq97-j23h-2vqw"

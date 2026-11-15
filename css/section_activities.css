@@ -255,6 +255,19 @@
   font-size: 0.85rem;
 }
 
+#section-activities .bug-grid a {
+  color: #263747;
+  text-decoration: underline;
+  text-decoration-color: #b5c0cb;
+  text-underline-offset: 2px;
+}
+
+#section-activities .bug-grid a:hover,
+#section-activities .bug-grid a:focus-visible {
+  color: #0b63ce;
+  text-decoration-color: currentColor;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   #section-activities .bug-grid {

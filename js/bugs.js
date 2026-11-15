@@ -10,10 +10,30 @@
   const pageLabel = document.getElementById('bugs-page');
   const previous = document.getElementById('bugs-prev');
   const next = document.getElementById('bugs-next');
+  const summary = document.getElementById('bugs-status-summary');
+  const summaryTotal = document.getElementById('bugs-status-total');
+  const summaryBar = document.getElementById('bugs-status-bar');
   const pageSize = 15;
   let page = 1;
 
   if (!search || !status || !rows.length) return;
+
+  const statuses = ['fixed', 'confirmed', 'pending'];
+  const totals = Object.fromEntries(statuses.map((name) => [
+    name, rows.filter((row) => row.dataset.status === name).length,
+  ]));
+  const counted = statuses.reduce((sum, name) => sum + totals[name], 0);
+  summaryTotal.textContent = counted;
+  summaryBar.setAttribute('aria-label', statuses.map((name) => `${totals[name]} ${name}`).join(', '));
+  statuses.forEach((name) => {
+    document.getElementById(`bugs-${name}-count`).textContent = totals[name];
+    if (!totals[name]) return;
+    const segment = document.createElement('span');
+    segment.className = `bugs-status-key--${name}`;
+    segment.style.flex = `${totals[name]} 1 0`;
+    summaryBar.appendChild(segment);
+  });
+  summary.hidden = false;
 
   function render() {
     const query = search.value.trim().toLowerCase();

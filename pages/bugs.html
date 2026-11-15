@@ -12,7 +12,17 @@ permalink: /bugs/
     </div>
 
     <div class="bugs-content">
-      <p class="bugs-intro">My reported Bugs and security vulnerabilities. The <a href="{{ '/activities' | relative_url }}">Activities</a> page has the project-level summary.</p>
+      <p class="bugs-intro">This amasses  correctness bugs and security vulnerabilities I discovered in real-world software. See <a href="{{ '/activities' | relative_url }}">Activities</a> for a project-level summary.</p>
+
+      <div id="bugs-status-summary" class="bugs-status-summary" aria-label="Report status distribution" hidden>
+        <div class="bugs-status-summary-total"><strong id="bugs-status-total"></strong> reports</div>
+        <div id="bugs-status-bar" class="bugs-status-bar" role="img"></div>
+        <div class="bugs-status-legend">
+          <span><i class="bugs-status-key bugs-status-key--fixed" aria-hidden="true"></i>Fixed <strong id="bugs-fixed-count"></strong></span>
+          <span><i class="bugs-status-key bugs-status-key--confirmed" aria-hidden="true"></i>Confirmed <strong id="bugs-confirmed-count"></strong></span>
+          <span><i class="bugs-status-key bugs-status-key--pending" aria-hidden="true"></i>Pending <strong id="bugs-pending-count"></strong></span>
+        </div>
+      </div>
 
       <div class="bugs-toolbar">
         <div class="bugs-search">
@@ -25,7 +35,7 @@ permalink: /bugs/
             <option value="all">All statuses</option>
             <option value="fixed">Fixed</option>
             <option value="confirmed">Confirmed</option>
-            <option value="reported">Reported</option>
+            <option value="pending">Pending</option>
           </select>
         </div>
       </div>
