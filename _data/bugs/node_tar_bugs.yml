@@ -1,0 +1,7 @@
+- date: "2026-11-28"
+  project: "node-tar"
+  title: "ReadEntry pending PAX size reapplication permits metadata-body file smuggling"
+  status: "fixed"
+  url: "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
+  reference: "CVE-2026-140237"
+  highlight: "file smuggling"

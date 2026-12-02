@@ -1,3 +1,15 @@
+- project: "node-tar"
+  links:
+    - label: "CVE-2026-140237"
+      url: "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
+
+- project: "elysia"
+  links:
+    - label: "GHSA-xj99-v483-474c"
+      url: "https://github.com/elysiajs/elysia/security/advisories/GHSA-xj99-v483-474c"
+    - label: "GHSA-878j-w97q-ggw5"
+      url: "https://github.com/elysiajs/elysia/security/advisories/GHSA-878j-w97q-ggw5"
+
 - project: "zip-rs/zip2"
   links:
     - label: "CVE-2026-115907"
