@@ -1,0 +1,7 @@
+- date: "2026-11-16"
+  project: "Kani"
+  title: "Kani compiler ICE when verifying uucore::locale::get_message"
+  status: "confirmed"
+  url: "https://github.com/model-checking/kani/issues/5185"
+  reference: "Issue #5185"
+  highlight: "compiler ICE"

@@ -82,3 +82,7 @@
 - project: "Latexify_py"
   count: 1
   url: "https://github.com/google/latexify_py/issues?q=is%3Aissue+author%3AYeaseen"
+
+- project: "Kani"
+  count: 1
+  url: "https://github.com/model-checking/kani/issues/5185"

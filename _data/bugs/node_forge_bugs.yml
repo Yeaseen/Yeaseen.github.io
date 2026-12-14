@@ -1,0 +1,7 @@
+- date: "2026-12-13"
+  project: "node-forge"
+  title: "basicConstraints bypass via duplicate extensions in verifyCertificateChain()"
+  status: "fixed"
+  url: "https://github.com/digitalbazaar/forge/security/advisories/GHSA-4f2g-8g52-xpr2"
+  reference: "GHSA-4f2g-8g52-xpr2"
+  highlight: "basicConstraints bypass"

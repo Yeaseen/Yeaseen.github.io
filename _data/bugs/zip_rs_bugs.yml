@@ -13,3 +13,11 @@
   url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-mpc8-q7jp-wjrf"
   reference: "GHSA-mpc8-q7jp-wjrf"
   highlight: "archive cloaking"
+
+- date: "2026-12-04"
+  project: "zip-rs/zip2"
+  title: "Archive directory metadata changes extraction-destination permissions"
+  status: "fixed"
+  url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-ph7r-c9v3-278x"
+  reference: "GHSA-ph7r-c9v3-278x"
+  highlight: "extraction-destination permissions"

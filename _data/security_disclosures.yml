@@ -1,14 +1,9 @@
-- project: "node-tar"
+- project: "russh"
   links:
-    - label: "CVE-2026-140237"
-      url: "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
-
-- project: "elysia"
-  links:
-    - label: "GHSA-xj99-v483-474c"
-      url: "https://github.com/elysiajs/elysia/security/advisories/GHSA-xj99-v483-474c"
-    - label: "GHSA-878j-w97q-ggw5"
-      url: "https://github.com/elysiajs/elysia/security/advisories/GHSA-878j-w97q-ggw5"
+    - label: "CVE-2026-128087"
+      url: "https://github.com/advisories/GHSA-9264-jvgf-6w2f"
+    - label: "CVE-2026-128088"
+      url: "https://github.com/advisories/GHSA-736f-c93q-9fwx"
 
 - project: "zip-rs/zip2"
   links:
@@ -16,13 +11,25 @@
       url: "https://github.com/advisories/GHSA-9hj8-73fh-9963"
     - label: "GHSA-mpc8-q7jp-wjrf"
       url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-mpc8-q7jp-wjrf"
+    - label: "GHSA-ph7r-c9v3-278x"
+      url: "https://github.com/zip-rs/zip2/security/advisories/GHSA-ph7r-c9v3-278x"
 
-- project: "russh"
+- project: "node-tar"
   links:
-    - label: "CVE-2026-128087"
-      url: "https://github.com/advisories/GHSA-9264-jvgf-6w2f"
-    - label: "CVE-2026-128088"
-      url: "https://github.com/advisories/GHSA-736f-c93q-9fwx"
+    - label: "CVE-2026-140237"
+      url: "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
+
+- project: "node-forge"
+  links:
+    - label: "GHSA-4f2g-8g52-xpr2"
+      url: "https://github.com/digitalbazaar/forge/security/advisories/GHSA-4f2g-8g52-xpr2"
+
+- project: "elysia"
+  links:
+    - label: "GHSA-xj99-v483-474c"
+      url: "https://github.com/elysiajs/elysia/security/advisories/GHSA-xj99-v483-474c"
+    - label: "GHSA-878j-w97q-ggw5"
+      url: "https://github.com/elysiajs/elysia/security/advisories/GHSA-878j-w97q-ggw5"
 
 - project: "libyang"
   links:
@@ -32,7 +39,6 @@
       url: "https://github.com/CESNET/libyang/security/advisories/GHSA-g4fc-jhgv-f3pc"
 
 - project: "libarchive"
-  description: "Confirmed and fixed vulnerability"
   links:
     - label: "Issue #3417"
       url: "https://github.com/libarchive/libarchive/issues/3417"
